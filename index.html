@@ -3,218 +3,196 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio | Developpeur Web Junior</title>
+    <title>Kikaf | Creative Developer Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="site-header">
-        <a class="logo" href="#accueil">
-            <span>K</span>
-            <strong>Kikaf</strong>
+    <canvas id="scene"></canvas>
+
+    <header class="shell-header">
+        <a class="identity" href="#home">
+            <span class="mark">K</span>
+            <span>
+                <strong>Kikaf</strong>
+                <small>creative web developer</small>
+            </span>
         </a>
 
         <nav>
-            <a href="#projets">Projets</a>
-            <a href="#competences">Competences</a>
-            <a href="#parcours">Parcours</a>
+            <a href="#work">Work</a>
+            <a href="#stack">Stack</a>
+            <a href="#lab">Lab</a>
             <a href="#contact">Contact</a>
         </nav>
     </header>
 
-    <main id="accueil">
-        <section class="hero">
+    <main id="home">
+        <section class="hero-shell">
             <div class="hero-copy">
-                <p class="eyebrow">BTS SIO SLAM - Developpeur Web Junior</p>
-                <h1>Je cree des applications web claires, utiles et orientees metier.</h1>
-                <p class="hero-text">
-                    Mon profil combine PHP, MySQL, interfaces propres et logique applicative.
-                    Je cherche a construire des projets simples a maintenir, faciles a expliquer
-                    et credibles pour un contexte professionnel.
+                <div class="status-pill">
+                    <span></span>
+                    Available for internship / junior role
+                </div>
+
+                <h1>
+                    I build useful web systems with a sharp interface and a clean logic.
+                </h1>
+
+                <p>
+                    Portfolio experimental pour montrer autre chose qu'un simple back-office :
+                    interfaces immersives, projets metier, PHP/MySQL solide et JavaScript interactif.
                 </p>
 
                 <div class="hero-actions">
-                    <a class="btn btn-primary" href="#projets">Explorer mes projets</a>
-                    <a class="btn btn-ghost" href="https://github.com/Kikboy7" target="_blank">Voir GitHub</a>
+                    <a class="button primary" href="#work">See projects</a>
+                    <a class="button" href="https://github.com/Kikboy7" target="_blank">GitHub profile</a>
                 </div>
             </div>
 
-            <aside class="hero-panel">
-                <div class="panel-top">
-                    <span></span>
-                    <span></span>
-                    <span></span>
+            <div class="orbit-card">
+                <div class="orbit-ring"></div>
+                <div class="orbit-ring second"></div>
+                <div class="core">
+                    <span>PHP</span>
+                    <strong>MySQL</strong>
+                    <em>JS</em>
                 </div>
-
-                <div class="terminal">
-                    <p><span>$</span> profil --resume</p>
-                    <p class="ok">PHP / MySQL / HTML / CSS / JavaScript</p>
-                    <p><span>$</span> projets --status</p>
-                    <p class="ok">SuperCar-Web : front + back-office</p>
-                    <p class="ok">HelpDesk-Web : tickets + roles</p>
-                    <p><span>$</span> objectif</p>
-                    <p class="ok">Stage, alternance ou premiere experience</p>
-                </div>
-            </aside>
+                <ul class="signal-list">
+                    <li><span>01</span> Auth systems</li>
+                    <li><span>02</span> CRUD apps</li>
+                    <li><span>03</span> Admin workflows</li>
+                    <li><span>04</span> Interactive UI</li>
+                </ul>
+            </div>
         </section>
 
-        <section class="metrics">
-            <article>
-                <strong>3</strong>
-                <span>projets presentes</span>
-            </article>
-            <article>
-                <strong>2</strong>
-                <span>applications PHP/MySQL</span>
-            </article>
-            <article>
-                <strong>1</strong>
-                <span>portfolio recruteur</span>
-            </article>
-            <article>
-                <strong>100%</strong>
-                <span>code explicable</span>
-            </article>
+        <section class="ticker">
+            <span>PHP</span>
+            <span>MySQL</span>
+            <span>JavaScript</span>
+            <span>GitHub</span>
+            <span>Dashboards</span>
+            <span>UX</span>
+            <span>Security basics</span>
         </section>
 
-        <section id="projets" class="section">
-            <div class="section-heading">
-                <p class="eyebrow">Selection</p>
-                <h2>Projets GitHub</h2>
-                <p>Des projets courts a comprendre, mais proches de besoins reels.</p>
+        <section id="work" class="section work-section">
+            <div class="section-head">
+                <p>Selected work</p>
+                <h2>Three repositories, three different signals.</h2>
             </div>
 
-            <div class="projects">
-                <article class="project featured">
-                    <div class="project-meta">
-                        <span>Projet BTS</span>
-                        <span>PHP / MySQL</span>
+            <div class="showcase">
+                <article class="case-card supercar">
+                    <div class="case-number">01</div>
+                    <div>
+                        <p class="case-type">Full-stack school project</p>
+                        <h3>SuperCar-Web</h3>
+                        <p>
+                            Application PHP/MySQL complete pour un concessionnaire :
+                            front client, authentification, demandes d'essai et back-office.
+                        </p>
                     </div>
-                    <h3>SuperCar-Web</h3>
-                    <p>
-                        Site dynamique pour un concessionnaire automobile : catalogue, connexion client,
-                        demandes d'essai, messages et back-office administrateur.
-                    </p>
-                    <div class="stack">
-                        <span>Sessions</span>
-                        <span>CRUD</span>
+                    <div class="case-footer">
+                        <span>PHP</span>
+                        <span>MySQL</span>
                         <span>Admin</span>
-                        <span>SQL</span>
+                        <a href="https://github.com/Kikboy7/SuperCar-Web" target="_blank">View repo</a>
                     </div>
-                    <a href="https://github.com/Kikboy7/SuperCar-Web" target="_blank">Ouvrir le depot</a>
                 </article>
 
-                <article class="project">
-                    <div class="project-meta">
-                        <span>Projet entreprise</span>
-                        <span>PHP / MySQL</span>
-                    </div>
-                    <h3>HelpDesk-Web</h3>
-                    <p>
-                        Application de tickets support avec utilisateurs, administrateur,
-                        priorites, statuts, commentaires et tableau de bord.
-                    </p>
-                    <div class="stack">
-                        <span>Tickets</span>
-                        <span>Roles</span>
-                        <span>Dashboard</span>
-                    </div>
-                    <a href="https://github.com/Kikboy7/HelpDesk-Web" target="_blank">Ouvrir le depot</a>
-                </article>
-
-                <article class="project">
-                    <div class="project-meta">
-                        <span>Vitrine</span>
-                        <span>HTML / CSS / JS</span>
-                    </div>
-                    <h3>Portfolio-Kikaf</h3>
-                    <p>
-                        Portfolio professionnel pour presenter mon profil, mes competences,
-                        mes projets et mon GitHub de maniere claire.
-                    </p>
-                    <div class="stack">
-                        <span>Responsive</span>
-                        <span>UI</span>
-                        <span>GitHub</span>
-                    </div>
-                    <a href="https://github.com/Kikboy7/Portfolio-Kikaf" target="_blank">Ouvrir le depot</a>
-                </article>
-            </div>
-        </section>
-
-        <section id="competences" class="section skills-section">
-            <div class="section-heading">
-                <p class="eyebrow">Competences</p>
-                <h2>Ce que je sais construire</h2>
-            </div>
-
-            <div class="skills-grid">
-                <article>
-                    <h3>Back-end</h3>
-                    <p>PHP, sessions, authentification, mots de passe hashes, requetes preparees.</p>
-                </article>
-                <article>
-                    <h3>Base de donnees</h3>
-                    <p>MySQL, relations entre tables, cles etrangeres, jointures, scripts SQL.</p>
-                </article>
-                <article>
-                    <h3>Front-end</h3>
-                    <p>HTML, CSS, interfaces responsives, formulaires, tableaux et experiences claires.</p>
-                </article>
-                <article>
-                    <h3>GitHub</h3>
-                    <p>Depots propres, README, commits, organisation de projets et presentation.</p>
-                </article>
-            </div>
-        </section>
-
-        <section id="parcours" class="section timeline-section">
-            <div class="section-heading">
-                <p class="eyebrow">Parcours</p>
-                <h2>Ma progression</h2>
-            </div>
-
-            <div class="timeline">
-                <article>
-                    <span>01</span>
+                <article class="case-card helpdesk">
+                    <div class="case-number">02</div>
                     <div>
-                        <h3>Apprentissage des bases</h3>
-                        <p>HTML, CSS, PHP, SQL et comprehension des formulaires.</p>
+                        <p class="case-type">SaaS support workflow</p>
+                        <h3>HelpDesk-Web</h3>
+                        <p>
+                            Board support type produit SaaS : tickets, roles, priorites,
+                            commentaires, vues par statut et experience plus moderne.
+                        </p>
+                    </div>
+                    <div class="case-footer">
+                        <span>PHP</span>
+                        <span>Kanban</span>
+                        <span>Support</span>
+                        <a href="https://github.com/Kikboy7/HelpDesk-Web" target="_blank">View repo</a>
                     </div>
                 </article>
-                <article>
-                    <span>02</span>
+
+                <article class="case-card portfolio">
+                    <div class="case-number">03</div>
                     <div>
-                        <h3>Projet complet SuperCar</h3>
-                        <p>Front-office, back-office, connexion, demandes d'essai et base relationnelle.</p>
+                        <p class="case-type">Visual identity</p>
+                        <h3>Portfolio-Kikaf</h3>
+                        <p>
+                            Une vitrine experimentale avec animation canvas, layout editorial
+                            et presentation orientee recruteur.
+                        </p>
                     </div>
-                </article>
-                <article>
-                    <span>03</span>
-                    <div>
-                        <h3>Projets GitHub recruteur</h3>
-                        <p>Ajout d'un portfolio et d'une application HelpDesk plus orientee entreprise.</p>
+                    <div class="case-footer">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Canvas</span>
+                        <a href="https://github.com/Kikboy7/Portfolio-Kikaf" target="_blank">View repo</a>
                     </div>
                 </article>
             </div>
         </section>
 
-        <section id="contact" class="contact-card">
+        <section id="stack" class="section stack-section">
+            <div class="section-head">
+                <p>Technical stack</p>
+                <h2>Simple foundations, pushed into polished projects.</h2>
+            </div>
+
+            <div class="stack-board">
+                <button class="stack-tab active" data-target="backend">Back-end</button>
+                <button class="stack-tab" data-target="database">Database</button>
+                <button class="stack-tab" data-target="frontend">Front-end</button>
+                <button class="stack-tab" data-target="workflow">Workflow</button>
+
+                <div class="stack-panel active" id="backend">
+                    <h3>PHP application logic</h3>
+                    <p>Sessions, roles, formulaires, validations, requetes preparees, redirections et pages protegees.</p>
+                </div>
+                <div class="stack-panel" id="database">
+                    <h3>MySQL relational model</h3>
+                    <p>Tables liees, cles etrangeres, jointures, donnees de demo et scripts SQL importables.</p>
+                </div>
+                <div class="stack-panel" id="frontend">
+                    <h3>Interface design</h3>
+                    <p>Layouts responsives, UI sombre ou SaaS, animations discretes, cards interactives et lisibilite.</p>
+                </div>
+                <div class="stack-panel" id="workflow">
+                    <h3>GitHub presentation</h3>
+                    <p>Depots separes, README, commits propres, structure lisible et projets comparables par un recruteur.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="lab" class="section lab-section">
+            <div class="lab-card">
+                <p>Developer lab</p>
+                <h2>What makes this profile different?</h2>
+                <div class="lab-grid">
+                    <span>Can explain the code</span>
+                    <span>Can ship fast</span>
+                    <span>Understands SQL links</span>
+                    <span>Builds real workflows</span>
+                    <span>Improves visual quality</span>
+                    <span>Uses GitHub seriously</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
             <div>
-                <p class="eyebrow">Contact</p>
-                <h2>Disponible pour un stage, une alternance ou une premiere experience.</h2>
-                <p>
-                    Je veux progresser sur des projets concrets, comprendre les besoins metier
-                    et produire un code propre que je sais expliquer.
-                </p>
+                <p>Ready</p>
+                <h2>Looking for a place to learn, build and prove value.</h2>
             </div>
-            <a class="btn btn-primary" href="mailto:kikabayj@gmail.com">Me contacter</a>
+            <a class="button primary" href="mailto:kikabayj@gmail.com">Contact me</a>
         </section>
     </main>
-
-    <footer>
-        <p>Portfolio concu pour presenter un profil web junior de maniere professionnelle.</p>
-        <a href="https://github.com/Kikboy7" target="_blank">github.com/Kikboy7</a>
-    </footer>
 
     <script src="script.js"></script>
 </body>
