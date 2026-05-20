@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Developpeur Web Junior</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">Portfolio</div>
+        <nav>
+            <a href="#projets">Projets</a>
+            <a href="#competences">Competences</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div>
+                <p class="label">BTS SIO - Developpement Web</p>
+                <h1>Developpeur web junior oriente applications utiles et code clair.</h1>
+                <p class="intro">
+                    Je construis des applications web simples, dynamiques et expliquees clairement :
+                    sites PHP/MySQL, espaces administrateur, formulaires, authentification et tableaux de bord.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn primary" href="#projets">Voir mes projets</a>
+                    <a class="btn secondary" href="https://github.com/Kikboy7" target="_blank">GitHub</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="projets" class="section">
+            <div class="section-title">
+                <span>Projets</span>
+                <h2>Applications realisees</h2>
+            </div>
+
+            <div class="project-grid">
+                <article class="project-card">
+                    <div class="project-tag">PHP / MySQL</div>
+                    <h3>SuperCar-Web</h3>
+                    <p>
+                        Application web pour un concessionnaire automobile avec front-office client,
+                        connexion, demandes d'essai et back-office administrateur.
+                    </p>
+                    <ul>
+                        <li>Connexion client et admin</li>
+                        <li>Gestion des voitures, services et messages</li>
+                        <li>Demandes d'essai avec statut</li>
+                    </ul>
+                    <a href="https://github.com/Kikboy7/SuperCar-Web" target="_blank">Voir le depot</a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-tag">PHP / MySQL</div>
+                    <h3>HelpDesk-Web</h3>
+                    <p>
+                        Application de gestion de tickets support pour suivre les demandes utilisateurs
+                        avec priorites, statuts et commentaires.
+                    </p>
+                    <ul>
+                        <li>Creation de tickets</li>
+                        <li>Gestion des statuts</li>
+                        <li>Commentaires par ticket</li>
+                    </ul>
+                    <a href="https://github.com/Kikboy7/HelpDesk-Web" target="_blank">Depot a venir</a>
+                </article>
+
+                <article class="project-card muted">
+                    <div class="project-tag">JavaScript / API</div>
+                    <h3>Meteo-Dashboard</h3>
+                    <p>
+                        Projet prevu pour montrer l'utilisation d'une API externe, la manipulation du DOM
+                        et un affichage dynamique en JavaScript.
+                    </p>
+                    <ul>
+                        <li>Recherche par ville</li>
+                        <li>Appel API</li>
+                        <li>Interface responsive</li>
+                    </ul>
+                    <a href="#contact">En preparation</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="competences" class="section split">
+            <div>
+                <span class="label">Competences</span>
+                <h2>Ce que je sais mettre en place</h2>
+            </div>
+
+            <div class="skills">
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Sessions</span>
+                <span>CRUD</span>
+                <span>Requetes preparees</span>
+                <span>Git / GitHub</span>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact">
+            <span class="label">Contact</span>
+            <h2>Disponible pour stage, alternance ou premiere experience.</h2>
+            <p>
+                Mon objectif est de progresser sur des projets concrets, comprendre les besoins
+                utilisateurs et livrer du code propre, simple et maintenable.
+            </p>
+            <a class="btn primary" href="mailto:kikabayj@gmail.com">Me contacter</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Portfolio developpe en HTML, CSS et JavaScript simple.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
