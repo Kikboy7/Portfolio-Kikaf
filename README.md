@@ -1,29 +1,15 @@
-# Portfolio-Kikaf
+# Portfolio E5 · Joon Kikabay
 
-Portfolio personnel pour presenter mon profil de developpeur web junior, mes competences et mes projets GitHub.
+Portfolio de BTS SIO, option SLAM : parcours, réalisations, compétences et preuves pour l’épreuve E5.
 
-## Objectif
+**[Consulter le portfolio sur GitHub Pages](https://kikboy7.github.io/Portfolio-Kikaf/)**
 
-Ce projet sert de vitrine professionnelle. Il permet a un recruteur de voir rapidement :
+Ouvrir `index.html` dans un navigateur, ou utiliser [WampServer](http://localhost/Portfolio-Kikaf/). Aucun module à installer. Les pages, images, fiches et présentations intégrées fonctionnent hors connexion ; les liens vers Canva, GitHub et les sources officielles demandent Internet.
 
-- mon profil ;
-- mes competences techniques ;
-- mes projets principaux ;
-- mon lien GitHub ;
-- mon contact.
+- `index.html` : accueil, parcours, réalisations et vue de travail des compétences.
+- `dossiers.html` : trois fiches imprimables et leurs présentations intégrées.
+- `assets/` : captures des démonstrations locales, illustrations et diagrammes de projet.
 
-## Technologies
+La vue des compétences est préparatoire. Elle ne remplace pas le tableau officiel de la session. Les attestations, rapports de stage d’origine, fichiers de configuration et sauvegardes restent hors du site.
 
-- HTML
-- CSS
-- JavaScript
-
-## Projets presentes
-
-- SuperCar-Web : application PHP/MySQL avec front-office et back-office
-- HelpDesk-Web : application de gestion de tickets support
-- Meteo-Dashboard : projet JavaScript/API prevu
-
-## Lancer le projet
-
-Ouvrir simplement le fichier `index.html` dans un navigateur.
+GitHub Pages publie directement la racine de la branche `main`. Le fichier `.nojekyll` désactive le traitement Jekyll.
