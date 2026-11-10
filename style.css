@@ -83,8 +83,7 @@ nav a { display: inline-flex; align-items: center; min-height: 36px; text-decora
 .project-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .88fr); gap: 32px; align-items: center; padding-block: 22px; border-top: 1px solid var(--line); }
 .project-media { display: block; aspect-ratio: 2.1; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
 .project-media img { height: 100%; object-fit: cover; object-position: top; }
-.diagram { background: #ecf0e7; }
-.project-media.diagram img { object-fit: contain; object-position: center; padding: 10px; }
+.project-media.cinetrack-app { aspect-ratio: 32 / 17; }
 .project-copy h3 { margin-block: 3px 5px; font-size: 30px; line-height: 1.13; }
 .tags { list-style: none; margin: 10px 0; padding: 0; display: flex; flex-wrap: wrap; gap: 7px 14px; }
 .tags li, .code { color: var(--warm); font: 600 13px/1.5 var(--mono); }
@@ -106,7 +105,7 @@ nav a { display: inline-flex; align-items: center; min-height: 36px; text-decora
 .dossier-head .actions { margin: 0; }
 .dossier-figure { border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
 .dossier-figure img { height: auto; max-height: 440px; object-fit: cover; object-position: top; }
-.dossier-figure.diagram img { object-fit: contain; padding: 12px; }
+.dossier-figure.cinetrack-app img { max-height: none; }
 .dossier-figure figcaption { padding: 9px 14px; color: var(--muted); background: var(--panel); font: 13px/1.5 var(--mono); }
 .facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 24px; margin: 24px 0; }
 .facts > div, .evidence > div { padding-top: 12px; border-top: 1px solid var(--line); }
